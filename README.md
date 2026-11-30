@@ -7,7 +7,7 @@ Evaluación Unit II – Caso 5 (Ciencia de Datos). Análisis de ocupación hotel
 * **Enlace:** http://monitoreohotelero.sectur.gob.mx/Reportes/Reportes.aspx
 
 ## Archivos incluidos
-* `Caso5_Ocupacion_Hotelera_Merida-2.ipynb`: Notebook con limpieza, exploración, análisis de calidad y respuestas a las 6 preguntas del caso.
+* `unit2-case5-hotel-occupancy-merida`: Notebook con limpieza, exploración, análisis de calidad y respuestas a las 6 preguntas del caso.
 * `DataturReportePublico.csv`: Dataset original descargado de DataTur (UTF-16).
 * `datatur_completo_limpio.csv`: Base estructurada en formato largo (13,608 registros).
 * `comparacion_ocupacion_merida.csv`: Tabla mensual comparativa con variaciones interanuales (pp), brechas y rankings.
